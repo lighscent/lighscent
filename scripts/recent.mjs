@@ -57,15 +57,16 @@ const block = [
   "| :---: | :--- | :---: | :---: |",
   ...rows,
   "",
-  `<sub>Dernière mise à jour : ${stampDate} à ${stampTime}</sub>`,
-  "",
   "</div>",
+  "",
+  `*Dernière mise à jour : ${stampDate} à ${stampTime}*`,
+  "",
   "<!-- RECENT:END -->",
 ].join(eol);
 const next = readme.replace(/<!-- RECENT:START -->[\s\S]*?<!-- RECENT:END -->/, () => block);
 
 // L'horodatage change à chaque passage : on n'écrit que si la liste a bougé.
-const strip = (s) => s.replace(/<sub>Dernière mise à jour : [^<]*<\/sub>/g, "");
+const strip = (s) => s.replace(/\*Dernière mise à jour :[^*]*\*/g, "");
 if (strip(next) === strip(readme)) {
   console.log("Liste déjà à jour.");
 } else {
