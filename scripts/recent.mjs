@@ -1,11 +1,8 @@
-// Régénère le bloc "Mis à jour récemment" du README entre les marqueurs RECENT.
-// Avec GH_TOKEN (PAT voyant tous les dépôts) : publics + privés.
-// Sans GH_TOKEN : dépôts publics seulement.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const USER = "lighscent";
-const TOP = 4;
-const IGNORE = new Set(["lighscent"]); // dépôts jamais listés ici
+const TOP = 5;
+const IGNORE = new Set(["lighscent"]);
 
 const token = process.env.GH_TOKEN;
 const url = token
@@ -26,14 +23,14 @@ const rows = (await res.json())
   .slice(0, TOP)
   .map((r) => {
     const label = r.private ? `**${r.name}**` : `**[${r.name}](${r.html_url})**`;
-    const desc = (r.description ?? "").replace(/\s+/g, " ").trim();
+    const desc = (r.description ?? "").replace(/\s+/g, " ").replace(/\|/g, "\\|").trim();
     const site = /^https?:\/\//.test(r.homepage ?? "") ? ` · [site](${r.homepage.trim()})` : "";
     const date = new Date(r.pushed_at).toLocaleDateString("fr-FR", {
       day: "2-digit",
       month: "2-digit",
       timeZone: "Europe/Paris",
     });
-    return `- ${label}${desc ? ` — ${desc}` : ""}${site} · \`${date}\``;
+    return `| ${label} | ${desc}${site} | \`${date}\` |`;
   });
 
 if (!rows.length) throw new Error("Aucun dépôt récupéré, README laissé intact.");
@@ -41,7 +38,17 @@ if (!rows.length) throw new Error("Aucun dépôt récupéré, README laissé int
 const path = "README.md";
 const readme = readFileSync(path, "utf8");
 const eol = readme.includes("\r\n") ? "\r\n" : "\n";
-const block = ["<!-- RECENT:START -->", ...rows, "<!-- RECENT:END -->"].join(eol);
+const block = [
+  "<!-- RECENT:START -->",
+  '<div align="center">',
+  "",
+  "| Projet | Description | Mis à jour |",
+  "| :---: | :--- | :---: |",
+  ...rows,
+  "",
+  "</div>",
+  "<!-- RECENT:END -->",
+].join(eol);
 const next = readme.replace(/<!-- RECENT:START -->[\s\S]*?<!-- RECENT:END -->/, () => block);
 
 if (next === readme) {
