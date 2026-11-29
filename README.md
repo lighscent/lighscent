@@ -33,13 +33,86 @@
 
 ## Projets & Réalisations
 
-<div align="center">
+### ⭐ Projets phares
 
-| Projet | Description | Stack | Lien |
-| :---: | :---: | :---: | :---: |
-| **Meganetwork** | A chill minecraft network | Java 25 | [meganetwork.space](http://meganetwork.space/) |
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔧 <a href="https://github.com/lighscent/desktop.engineer">desktop.engineer</a></h3>
+      <p>Boîte à outils hors-ligne pour ingénieurs système, développeurs et sysadmins.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
+        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/lighscent/desktop.engineer">↗ Code</a> ·
+        <a href="https://desktop.engineer/">↗ Démo</a> ·
+        <img src="https://img.shields.io/github/stars/lighscent/desktop.engineer?style=flat-square&color=3fb950&logo=github" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/lighscent/githubplus">githubplus</a></h3>
+      <p>Extension Chrome &amp; Firefox qui enrichit GitHub : interface épurée, réglages en plus.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+        <img src="https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/lighscent/githubplus">↗ Code</a> ·
+        <img src="https://img.shields.io/github/stars/lighscent/githubplus?style=flat-square&color=3fb950&logo=github" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧹 <a href="https://github.com/lighscent/CleanerTool">CleanerTool</a></h3>
+      <p>Nettoyage multi-OS pour libérer de l'espace et regagner en performance.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows11&logoColor=white" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+        <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/lighscent/CleanerTool">↗ Code</a> ·
+        <img src="https://img.shields.io/github/stars/lighscent/CleanerTool?style=flat-square&color=3fb950&logo=github" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 <a href="https://github.com/lighscent/CashiGo">CashiGo</a></h3>
+      <p>Logiciel de caisse open source pour Windows : simple, rapide et sécurisé.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows11&logoColor=white" />
+        <img src="https://img.shields.io/badge/Open%20Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/lighscent/CashiGo">↗ Code</a> ·
+        <img src="https://img.shields.io/github/stars/lighscent/CashiGo?style=flat-square&color=3fb950&logo=github" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" colspan="2" valign="top">
+      <h3>💾 <a href="https://github.com/lighscent/xOS">xOS</a></h3>
+      <p>Un OS 32 bits minimal, écrit en assembleur et en Rust.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat-square&logo=assemblyscript&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/lighscent/xOS">↗ Code</a> ·
+        <img src="https://img.shields.io/github/stars/lighscent/xOS?style=flat-square&color=3fb950&logo=github" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-</div>
+### 🕒 Mis à jour récemment
+
+- **[githubplus](https://github.com/lighscent/githubplus)** — extension navigateur pour GitHub · `28/11`
+- **[ModPanel](https://github.com/lighscent/ModPanel)** — panneau de modération pour serveurs Minecraft, Java · `28/11`
+- **[LogXpert](https://github.com/lighscent/LogXpert)** — logger Node.js, sortie colorée et rotation quotidienne · `28/11`
+- **[RecSpoof](https://github.com/lighscent/RecSpoof)** — masque des fenêtres Windows de la capture d'écran, C++ · `13/11`
 
 ---
 
