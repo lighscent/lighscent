@@ -39,13 +39,13 @@
 | :---: | :--- | :---: | :---: |
 | **[githubplus](https://github.com/lighscent/githubplus)** | Upgrade your GitHub experience with custom enhancements and a streamlined interface. | JavaScript | `29/11` |
 | **[DiscordBot](https://github.com/lighscent/DiscordBot)** | Discord Bot Template for npm module discord.js v14 | JavaScript | `29/11` |
+| **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `29/11` |
 | **[ModPanel](https://github.com/lighscent/ModPanel)** | A powerful moderation panel for your Minecraft server. | Java | `28/11` |
 | **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `28/11` |
-| **[prompts](https://github.com/lighscent/prompts)** | Reusable AI prompts, organized by domain | — | `26/11` |
 
 </div>
 
-*Dernière mise à jour : 29/11/2026 à 04:03*
+*Dernière mise à jour : 29/11/2026 à 12:43*
 
 <!-- RECENT:END -->
 
