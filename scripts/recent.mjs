@@ -24,13 +24,12 @@ const rows = (await res.json())
   .map((r) => {
     const label = r.private ? `**${r.name}**` : `**[${r.name}](${r.html_url})**`;
     const desc = (r.description ?? "").replace(/\s+/g, " ").replace(/\|/g, "\\|").trim();
-    const site = /^https?:\/\//.test(r.homepage ?? "") ? ` · [site](${r.homepage.trim()})` : "";
     const date = new Date(r.pushed_at).toLocaleDateString("fr-FR", {
       day: "2-digit",
       month: "2-digit",
       timeZone: "Europe/Paris",
     });
-    return `| ${label} | ${desc}${site} | \`${date}\` |`;
+    return `| ${label} | ${desc} | ${r.language ?? "—"} | \`${date}\` |`;
   });
 
 if (!rows.length) throw new Error("Aucun dépôt récupéré, README laissé intact.");
@@ -42,8 +41,8 @@ const block = [
   "<!-- RECENT:START -->",
   '<div align="center">',
   "",
-  "| Projet | Description | Mis à jour |",
-  "| :---: | :--- | :---: |",
+  "| Projet | Description | Langage | Mis à jour |",
+  "| :---: | :--- | :---: | :---: |",
   ...rows,
   "",
   "</div>",
