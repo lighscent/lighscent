@@ -12,23 +12,6 @@
   ---
 </div>
 
-## Objectifs et Vue d'ensemble
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li><b>Webchat :</b> Déploiement et maintenance d'une solution de messagerie temps-réel.</li>
-        <li><b>Open Source :</b> Contribution à des projets open source et développement de solutions libres.</li>
-        <li><b>SaaS :</b> Mise en place de solutions SaaS auto-rémunérées.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## Projets & Réalisations
@@ -39,20 +22,23 @@
 
 | Projet | Description | Stack | Lien |
 | :---: | :---: | :---: | :---: |
-| 🔧 **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | Boîte à outils hors-ligne pour ingénieurs système, développeurs et sysadmins. | Vue.js · Tailwind | [Code](https://github.com/lighscent/desktop.engineer) · [Démo](https://desktop.engineer/) |
-| 🧩 **[githubplus](https://github.com/lighscent/githubplus)** | Extension Chrome & Firefox qui enrichit GitHub : interface épurée, réglages en plus. | JavaScript · Chrome · Firefox | [Code](https://github.com/lighscent/githubplus) |
-| 🧹 **[CleanerTool](https://github.com/lighscent/CleanerTool)** | Nettoyage multi-OS pour libérer de l'espace et regagner en performance. | Windows · Linux · macOS | [Code](https://github.com/lighscent/CleanerTool) |
-| 🧾 **[CashiGo](https://github.com/lighscent/CashiGo)** | Logiciel de caisse open source pour Windows : simple, rapide et sécurisé. | Windows · Open Source | [Code](https://github.com/lighscent/CashiGo) |
-| 💾 **[xOS](https://github.com/lighscent/xOS)** | Un OS 32 bits minimal, écrit en assembleur et en Rust. | Rust · Assembleur | [Code](https://github.com/lighscent/xOS) |
+| **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | Boîte à outils hors-ligne pour ingénieurs système, développeurs et sysadmins. | Vue.js · Tailwind | [Code](https://github.com/lighscent/desktop.engineer) · [Démo](https://desktop.engineer/) |
+| **[githubplus](https://github.com/lighscent/githubplus)** | Extension Chrome & Firefox qui enrichit GitHub : interface épurée, réglages en plus. | JavaScript · Chrome · Firefox | [Code](https://github.com/lighscent/githubplus) |
+| **[LogXpert](https://github.com/lighscent/LogXpert)** | Logger Node.js, sortie colorée et rotation quotidienne. | Node.js · JavaScript | [Code](https://github.com/lighscent/LogXpert) |
+| **[ModPanel](https://github.com/lighscent/ModPanel)** | Panneau de modération pour serveurs Minecraft, Java. | Java · Minecraft | [Code](https://github.com/lighscent/ModPanel) |
+| **[RecSpoof](https://github.com/lighscent/RecSpoof)** | Masque des fenêtres Windows de la capture d'écran. | C++ | [Code](https://github.com/lighscent/RecSpoof) |
+| **[xOS](https://github.com/lighscent/xOS)** | Un OS 32 bits minimal, écrit en assembleur et en Rust. | Rust · Assembleur | [Code](https://github.com/lighscent/xOS) |
 
 </div>
 
 ### 🕒 Mis à jour récemment
 
-- **[githubplus](https://github.com/lighscent/githubplus)** — extension navigateur pour GitHub · `28/11`
-- **[ModPanel](https://github.com/lighscent/ModPanel)** — panneau de modération pour serveurs Minecraft, Java · `28/11`
-- **[LogXpert](https://github.com/lighscent/LogXpert)** — logger Node.js, sortie colorée et rotation quotidienne · `28/11`
-- **[RecSpoof](https://github.com/lighscent/RecSpoof)** — masque des fenêtres Windows de la capture d'écran, C++ · `13/11`
+<!-- RECENT:START -->
+- **[githubplus](https://github.com/lighscent/githubplus)** — Upgrade your GitHub experience with custom enhancements and a streamlined interface. · `29/11`
+- **[DiscordBot](https://github.com/lighscent/DiscordBot)** — Discord Bot Template for npm module discord.js v14 · `29/11`
+- **[ModPanel](https://github.com/lighscent/ModPanel)** — A powerful moderation panel for your Minecraft server. · [site](https://modrinth.com/plugin/modpanel) · `28/11`
+- **[LogXpert](https://github.com/lighscent/LogXpert)** — A powerful logging library for Node.js with colorful output and daily file rotation · [site](https://www.npmjs.com/package/logxpert) · `28/11`
+<!-- RECENT:END -->
 
 ---
 
@@ -87,6 +73,9 @@
 
 ## Analyse d'Activité
 
+<p align="center">
+  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="60%" />
+</p>
 <p align="center">
   <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="40%" />
   <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="40%" />
