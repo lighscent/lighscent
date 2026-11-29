@@ -37,6 +37,18 @@ if (!rows.length) throw new Error("Aucun dépôt récupéré, README laissé int
 const path = "README.md";
 const readme = readFileSync(path, "utf8");
 const eol = readme.includes("\r\n") ? "\r\n" : "\n";
+const now = new Date();
+const stampDate = now.toLocaleDateString("fr-FR", {
+  day: "2-digit",
+  month: "2-digit",
+  year: "numeric",
+  timeZone: "Europe/Paris",
+});
+const stampTime = now.toLocaleTimeString("fr-FR", {
+  hour: "2-digit",
+  minute: "2-digit",
+  timeZone: "Europe/Paris",
+});
 const block = [
   "<!-- RECENT:START -->",
   '<div align="center">',
@@ -45,12 +57,16 @@ const block = [
   "| :---: | :--- | :---: | :---: |",
   ...rows,
   "",
+  `<sub>Dernière mise à jour : ${stampDate} à ${stampTime}</sub>`,
+  "",
   "</div>",
   "<!-- RECENT:END -->",
 ].join(eol);
 const next = readme.replace(/<!-- RECENT:START -->[\s\S]*?<!-- RECENT:END -->/, () => block);
 
-if (next === readme) {
+// L'horodatage change à chaque passage : on n'écrit que si la liste a bougé.
+const strip = (s) => s.replace(/<sub>Dernière mise à jour : [^<]*<\/sub>/g, "");
+if (strip(next) === strip(readme)) {
   console.log("Liste déjà à jour.");
 } else {
   writeFileSync(path, next);
