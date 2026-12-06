@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `06/12` |
 | **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `05/12` |
 | **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | — | `05/12` |
-| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `05/12` |
 | **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `30/11` |
 | **[githubplus](https://github.com/lighscent/githubplus)** | Upgrade your GitHub experience with custom enhancements and a streamlined interface. | JavaScript | `29/11` |
 
 </div>
 
-*Dernière mise à jour : 05/12/2026 à 21:10*
+*Dernière mise à jour : 06/12/2026 à 21:11*
 
 <!-- RECENT:END -->
 
