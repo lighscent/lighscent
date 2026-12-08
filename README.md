@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **delicious-crousty** | Site Delicious Crousty — Express, EJS, Tailwind | EJS | `07/12` |
+| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `07/12` |
 | **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `06/12` |
-| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `06/12` |
 | **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `05/12` |
 | **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | — | `05/12` |
-| **[githubplus](https://github.com/lighscent/githubplus)** | Upgrade your GitHub experience with custom enhancements and a streamlined interface. | JavaScript | `29/11` |
 
 </div>
 
-*Dernière mise à jour : 07/12/2026 à 03:22*
+*Dernière mise à jour : 08/12/2026 à 03:54*
 
 <!-- RECENT:END -->
 
