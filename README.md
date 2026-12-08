@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | The ultimate offline-first toolkit for system engineers, developers, and sysadmins. | Vue | `08/12` |
 | **delicious-crousty** | Site Delicious Crousty — Express, EJS, Tailwind | EJS | `07/12` |
 | **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `07/12` |
 | **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `06/12` |
 | **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `05/12` |
-| **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | — | `05/12` |
 
 </div>
 
-*Dernière mise à jour : 08/12/2026 à 03:54*
+*Dernière mise à jour : 08/12/2026 à 15:06*
 
 <!-- RECENT:END -->
 
