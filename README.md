@@ -37,7 +37,7 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
-| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `08/12` |
+| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `09/12` |
 | **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | The ultimate offline-first toolkit for system engineers, developers, and sysadmins. | Vue | `08/12` |
 | **delicious-crousty** | Site Delicious Crousty — Express, EJS, Tailwind | EJS | `07/12` |
 | **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `06/12` |
@@ -45,7 +45,7 @@
 
 </div>
 
-*Dernière mise à jour : 09/12/2026 à 02:13*
+*Dernière mise à jour : 10/12/2026 à 06:35*
 
 <!-- RECENT:END -->
 
