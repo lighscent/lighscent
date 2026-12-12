@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `11/12` |
 | **[EventFlow](https://github.com/lighscent/EventFlow)** | A lightweight, simple Discord bot to receive GitHub and Forgejo repository events via webhooks and post them in your Discord channels. | JavaScript | `11/12` |
 | **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | — | `11/12` |
-| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `10/12` |
 | **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | The ultimate offline-first toolkit for system engineers, developers, and sysadmins. | Vue | `10/12` |
 | **delicious-crousty** | Site Delicious Crousty — Express, EJS, Tailwind | EJS | `07/12` |
 
 </div>
 
-*Dernière mise à jour : 11/12/2026 à 12:57*
+*Dernière mise à jour : 12/12/2026 à 06:44*
 
 <!-- RECENT:END -->
 
