@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `17/12` |
 | **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | The ultimate offline-first toolkit for system engineers, developers, and sysadmins. | Vue | `16/12` |
 | **[egg-plus](https://github.com/lighscent/egg-plus)** | Up-to-date Pterodactyl eggs. | Dockerfile | `15/12` |
-| **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `14/12` |
 | **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `12/12` |
 | **[EventFlow](https://github.com/lighscent/EventFlow)** | A lightweight, simple Discord bot to receive GitHub and Forgejo repository events via webhooks and post them in your Discord channels. | JavaScript | `11/12` |
 
 </div>
 
-*Dernière mise à jour : 17/12/2026 à 00:53*
+*Dernière mise à jour : 17/12/2026 à 19:16*
 
 <!-- RECENT:END -->
 
