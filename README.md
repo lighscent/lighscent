@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `23/12` |
+| **[CreativeVersion](https://github.com/lighscent/CreativeVersion)** | A client-side Fabric mod that outlines in red the items that don't really exist on the server you're playing on. | Java | `23/12` |
 | **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | GLSL | `22/12` |
 | **OneAntiCheat** | A minecraft 26.2 anti cheat | Java | `17/12` |
 | **[desktop.engineer](https://github.com/lighscent/desktop.engineer)** | The ultimate offline-first toolkit for system engineers, developers, and sysadmins. | Vue | `16/12` |
-| **[egg-plus](https://github.com/lighscent/egg-plus)** | Up-to-date Pterodactyl eggs. | Dockerfile | `15/12` |
-| **[LogXpert](https://github.com/lighscent/LogXpert)** | A powerful logging library for Node.js with colorful output and daily file rotation | JavaScript | `12/12` |
 
 </div>
 
-*Dernière mise à jour : 22/12/2026 à 17:34*
+*Dernière mise à jour : 23/12/2026 à 03:02*
 
 <!-- RECENT:END -->
 
