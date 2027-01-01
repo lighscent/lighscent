@@ -37,15 +37,15 @@
 
 | Projet | Description | Langage | Mis à jour |
 | :---: | :--- | :---: | :---: |
+| **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `01/01` |
 | **[FQDN](https://github.com/lighscent/FQDN)** | Chrome extension: RDAP domain registration lookup with cache and new-domain warnings | JavaScript | `30/12` |
 | **[Docking](https://github.com/lighscent/Docking)** | a home-made docker dashboard | EJS | `24/12` |
-| **MegaNetwork** | Minecraft Network open for Java and Bedrock | Java | `23/12` |
 | **[CreativeVersion](https://github.com/lighscent/CreativeVersion)** | A client-side Fabric mod that outlines in red the items that don't really exist on the server you're playing on. | Java | `23/12` |
 | **[meganetwork_pack](https://github.com/lighscent/meganetwork_pack)** |  | GLSL | `22/12` |
 
 </div>
 
-*Dernière mise à jour : 30/12/2026 à 22:56*
+*Dernière mise à jour : 01/01/2027 à 08:58*
 
 <!-- RECENT:END -->
 
